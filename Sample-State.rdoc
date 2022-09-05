@@ -1,0 +1,122 @@
+{
+  entities:{
+    users:{
+      1:{
+        id: 1,
+        name: 'Bob Skywalker',
+        email: 'bobskywalker@gmail.com',
+        birthdate: '1909-06-28',
+        bio: 'I am the coolest guy in town!'
+      },
+
+      2:{
+        id: 2,
+        name: 'Johnny Depo',
+        email: 'homedepot@gmail.com',
+        birthdate: '1939-06-28',
+        bio: 'I love dior sauvage!'
+      },
+
+      3:{
+        id: 3,
+        name: 'Naruto Uzumaki',
+        email: 'ramendewa@gmail.com',
+        birthdate: '1999-06-28',
+        bio: 'I am the Hokage detsu!'
+      }
+    },
+
+    listings: {
+      1:{
+        id: 1,
+        title: 'bayside Scenery',
+        host_id: 4,
+        address: '321 planet circle',
+        city: 'Tahoe',
+        state: 'California',
+        zip: 97201,
+        num_beds: 6,
+        latitude: 32.58437202123815,
+        longitude: 139.4405948438,
+        price: 300
+      },
+
+      2:{
+        id: 2,
+        title: 'Downtown apartment',
+        host_id: 12,
+        address: '653 Market St',
+        city: 'San Francisco',
+        state: 'California',
+        zip: 90012,
+        num_beds: 3,
+        latitude: 21.584373221213,
+        longitude: 12.312041248412,
+        price: 200
+      }
+    },
+
+    bookings: {
+      23: {
+        id: 23,
+        start_date: '2022-10-02',
+        end_date: '2022-10-05',
+        num_guests: 3,
+        guest_id: 5,
+        listing_id: 2
+      },
+      121: {
+        id: 121,
+        start_date: '2022-11-05',
+        end_date: '2022-11-15',
+        num_guests: 2,
+        guest_id: 12,
+        listing_id: 1
+      },
+      223: {
+        id: 223,
+        start_date: '2022-12-02',
+        end_date: '2022-12-15',
+        num_guests: 4,
+        guest_id: 17,
+        listing_id: 12
+      }
+    },
+
+    reviews: {
+      1:{
+        id: 1,
+        description: 'place is decent and host was nice but price is a little too high for this neighborhood!',
+        rating: 4.6,
+        guest_id: 2,
+        listing_id: 3,
+        host_rating: 5
+      },
+      31:{
+        id: 31,
+        description: 'the host is super nice and gave us a suprise gift before we left ! would definitely recommend!',
+        rating: 4.9,
+        guest_id: 3,
+        listing_id: 1,
+        host_rating: 5
+      }
+    }
+
+    ui: {
+      modal: 'login'
+    },
+
+    errors: {
+      login: ['Invalid credentials'],
+      review: ['Please fill out all fields']
+    },
+
+    session: {
+      currentUserId: 6,
+      currentUserBookings: [873, 924]
+    }
+
+  }
+
+
+}
